@@ -1,0 +1,10 @@
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\AiAssistantApplication.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\config\CorsConfig.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\controller\AiController.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\controller\GlobalExceptionHandler.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\dto\AiDtos.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\llm\ChatMessage.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\llm\OpenAiChatClient.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\llm\ProviderProperties.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\service\AiOrchestratorService.java
+D:\aimodel\java\ai-assistant-backend\src\main\java\com\aimodel\assistant\util\JsonExtractionUtil.java

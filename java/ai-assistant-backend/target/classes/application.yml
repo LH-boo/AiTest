@@ -1,0 +1,30 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-assistant-backend
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+ai:
+  provider:
+    doubao:
+      # 火山引擎「方舟」豆包官方接口（OpenAI 兼容）
+      # 控制台: https://console.volcengine.com/ark
+      # 步骤: 1) 创建 API Key  2) 创建推理接入点，把 Endpoint ID 填到 model
+      base-url: "https://ark.cn-beijing.volces.com/api/v3"
+      api-key: "${DOUBAO_API_KEY:}"
+      # model 填你的「推理接入点 ID」，形如 ep-20241114133215-xxxxx
+      model: "ep-xxxxxxxx-xxxxx"
+
+cors:
+  allowed-origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+    - "*"
+

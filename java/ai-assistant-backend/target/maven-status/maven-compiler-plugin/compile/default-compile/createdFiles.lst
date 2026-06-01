@@ -1,0 +1,17 @@
+com\aimodel\assistant\controller\GlobalExceptionHandler.class
+com\aimodel\assistant\AiAssistantApplication.class
+com\aimodel\assistant\llm\ChatMessage.class
+com\aimodel\assistant\service\AiOrchestratorService.class
+com\aimodel\assistant\config\CorsConfig.class
+com\aimodel\assistant\dto\AiDtos.class
+com\aimodel\assistant\dto\AiDtos$CodegenData.class
+com\aimodel\assistant\util\JsonExtractionUtil.class
+com\aimodel\assistant\llm\ProviderProperties.class
+com\aimodel\assistant\dto\AiDtos$BugfixData.class
+com\aimodel\assistant\dto\AiDtos$DocgenData.class
+com\aimodel\assistant\dto\AiDtos$AiResponse.class
+com\aimodel\assistant\llm\OpenAiChatClient.class
+com\aimodel\assistant\controller\AiController.class
+com\aimodel\assistant\dto\AiDtos$BugfixRequest.class
+com\aimodel\assistant\dto\AiDtos$DocgenRequest.class
+com\aimodel\assistant\dto\AiDtos$CodegenRequest.class
